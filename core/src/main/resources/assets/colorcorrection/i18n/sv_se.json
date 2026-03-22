@@ -1,1 +1,33 @@
-{}
+{
+    "colorcorrection": {
+        "settings": {
+            "name": "Färgkorrigering",
+            "enabled": {
+                "name": "Aktivera"
+            },
+            "red": {
+                "name": "Röd"
+            },
+            "green": {
+                "name": "Grön"
+            },
+            "blue": {
+                "name": "Blå"
+            },
+            "hue": {
+                "name": "Nyans"
+            },
+            "saturation": {
+                "name": "Mättnad"
+            },
+            "lightness": {
+                "name": "Ljusstyrka"
+            }
+        },
+        "blackscreen": {
+            "popup": {
+                "title": "Färgkorrigering: Potentiell svartskärm upptäckt"
+            }
+        }
+    }
+}
