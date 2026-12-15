@@ -3,7 +3,7 @@
         "settings": {
             "name": "Färgkorrigering",
             "enabled": {
-                "name": "Aktivera"
+                "name": "Aktiverad"
             },
             "red": {
                 "name": "Röd"
@@ -26,7 +26,13 @@
         },
         "blackscreen": {
             "popup": {
-                "title": "Färgkorrigering: Potentiell svartskärm upptäckt"
+                "title": "Färgkorrigering: Potentiell svartskärm upptäckt",
+                "description": "Dina inställningar i ColorCorrection-tillägget kan orsaka en svart skärm.\nVill du återställa till standardinställningar?",
+                "hideNextTime": "Visa inte det här meddelandet under de kommande %s dagarna",
+                "button": {
+                    "reset": "Återställ inställningar",
+                    "ignore": "Ignorera"
+                }
             }
         }
     }
